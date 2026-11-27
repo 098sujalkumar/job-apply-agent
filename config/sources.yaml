@@ -1,0 +1,94 @@
+# Public ATS job boards & remote tech APIs tailored for Remote, AI, Automation, ML & Backend roles.
+# Add or remove company board tokens freely — Greenhouse, Lever, and Ashby expose
+# official public JSON feeds for company career sites.
+
+greenhouse_boards:
+  - gitlab
+  - zapier
+  - huggingface
+  - anthropic
+  - scaleai
+  - databricks
+  - stripe
+  - cloudflare
+  - figma
+  - discord
+  - coinbase
+  - reddit
+  - vercel
+  - datadog
+  - mongodb
+  - dropbox
+  - twilio
+  - intercom
+  - postman
+  - razorpay
+  - browserstack
+  - atlassian
+  - canva
+  - okta
+  - deepgram
+  - assemblyai
+  - retool
+  - airtable
+  - grafana
+  - elastic
+  - sourcegraph
+  - airbyte
+  - temporal
+  - prefect
+  - clickhouse
+  - dbt-labs
+  - tailscale
+  - planetscale
+  - canonical
+
+lever_boards:
+  - mistral
+  - palantir
+  - spotify
+  - netflix
+  - shopify
+  - wealthsimple
+  - framer
+  - cohere
+
+ashby_boards:
+  - openai
+  - perplexity
+  - cursor
+  - elevenlabs
+  - modal
+  - langfuse
+  - langchain
+  - n8n
+  - posthog
+  - linear
+  - notion
+  - ramp
+  - supabase
+  - resend
+  - vanta
+  - cohere
+  - pinecone
+  - togetherai
+  - clay
+  - gumloop
+  - zapier
+  - replit
+  - replicate
+  - raycast
+  - firecrawl
+  - browserbase
+  - runway
+
+# Public remote-only tech job feeds (great for discovering remote AI & engineering jobs worldwide)
+enable_remoteok: true
+enable_remotive: true
+enable_himalayas: true
+enable_jobicy: true
+enable_arbeitnow: true
+remotive_categories:
+  - software-dev
+  - data
+  - devops

@@ -1,0 +1,99 @@
+# Copy this file to config/profile.yaml and fill in your real details.
+candidate:
+  first_name: "Sujal"
+  last_name: "Kumar"
+  email: "you@example.com"
+  phone: "+91-9876543210"
+  location: "Bengaluru, India"
+  linkedin_url: "https://linkedin.com/in/your-handle"
+  github_url: "https://github.com/your-handle"
+  portfolio_url: "https://your-portfolio.dev"
+  current_company: "Independent / Student"
+  current_title: "Software Engineer"
+  years_experience: 1
+  # Path to your PDF resume (relative to project root or absolute)
+  resume_path: "data/resume.pdf"
+  # Optional: plain-text summary used alongside your PDF text for AI matching & tailoring
+  summary: >
+    Software engineer experienced in Python, TypeScript, React, backend APIs,
+    machine learning, and cloud tooling. Passionate about building reliable,
+    high-impact software products.
+  skills:
+    - Python
+    - JavaScript
+    - TypeScript
+    - React
+    - Node.js
+    - FastAPI
+    - SQL
+    - Docker
+    - Git
+    - Machine Learning
+
+work_authorization:
+  authorized_in_country: "Yes"
+  require_sponsorship: "No"
+  willing_to_relocate: "Yes"
+  notice_period: "Immediate / 30 days"
+  expected_salary: ""
+
+preferences:
+  # Roles the agent should prioritize
+  target_titles:
+    - "Software Engineer"
+    - "Backend Engineer"
+    - "Full Stack Engineer"
+    - "Frontend Engineer"
+    - "AI Engineer"
+    - "Machine Learning Engineer"
+    - "Python Developer"
+    - "Software Development Engineer"
+    - "New Grad"
+    - "Intern"
+  # Roles to skip automatically
+  excluded_titles:
+    - "Staff"
+    - "Principal"
+    - "Director"
+    - "VP"
+    - "Head of"
+    - "Distinguished"
+    - "Account Executive"
+    - "Sales"
+    - "Recruiter"
+    - "Legal"
+  # Empty list = allow all locations; otherwise job location must match at least one substring
+  preferred_locations:
+    - "Remote"
+    - "India"
+    - "Bengaluru"
+    - "Bangalore"
+    - "Hyderabad"
+    - "Anywhere"
+  remote_only: false
+  # Minimum AI/keyword match score (0-100) to add a job to the application queue
+  min_match_score: 60
+
+automation:
+  # Maximum applications to process per day (respects rate limits & review workflow)
+  daily_apply_limit: 50
+  # Keep true so the browser stays visible and pauses for your review / CAPTCHA / login
+  review_before_submit: true
+  # Seconds to pause between opening different company application pages
+  delay_between_jobs_seconds: 4
+  # Persistent browser profile directory so sessions stay logged in
+  browser_profile_dir: "data/browser_profile"
+  # Daily scheduler time (24h HH:MM local time)
+  daily_schedule_time: "09:00"
+  # Dashboard server binding
+  dashboard_host: "127.0.0.1"
+  dashboard_port: 8765
+
+# Standard answers reused across common ATS screening questions
+custom_answers:
+  why_interested: >
+    I admire the engineering culture and technical depth of the team, and my
+    background in Python, full-stack web development, and AI systems aligns
+    closely with this role.
+  pronouns: ""
+  how_did_you_hear: "Company Careers Page"
